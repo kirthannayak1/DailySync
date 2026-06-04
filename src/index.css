@@ -1,0 +1,256 @@
+/* =========================
+   GLOBAL THEME
+   LIGHT MINT GREEN + CYAN ACCENTS
+========================= */
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eafff3; /* lightest green mint */
+  color: #1f2937;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* =========================
+   CARDS (CLEAN WHITE)
+========================= */
+
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  border: 1px solid #d9fbe6;
+}
+
+/* =========================
+   NAVBAR (CYAN FOCUS)
+========================= */
+
+.navbar {
+  background: #06b6d4; /* cyan */
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 14px;
+  color: white;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.navbar h2 {
+  margin: 0;
+  color: white;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+  background: #06b6d4;
+  color: white;
+  border: none;
+  padding: 9px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 0 5px;
+  transition: 0.2s ease;
+  font-weight: 500;
+}
+
+button:hover {
+  background: #0891b2;
+  transform: translateY(-1px);
+}
+
+/* Logout (soft green accent) */
+.logout {
+  background: #34d399; /* light green */
+}
+
+.logout:hover {
+  background: #10b981;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+input,
+textarea,
+select {
+  width: 97%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #c7f9d8;
+  outline: none;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #06b6d4;
+  box-shadow: 0 0 0 2px rgba(6, 182, 212, 0.15);
+}
+
+/* =========================
+   TABLE
+========================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+th {
+  background: #e0fdfa; /* very light cyan-green mix */
+  padding: 12px;
+  text-align: left;
+  color: #0f172a;
+}
+
+td {
+  padding: 12px;
+  border-top: 1px solid #e6f7ee;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+a {
+  color: #06b6d4;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   ANALYTICS
+========================= */
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.analytics-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px;
+  text-align: center;
+  border: 1px solid #d9fbe6;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.analytics-card h4 {
+  color: #6b7280;
+  margin: 0;
+}
+
+.analytics-card h2 {
+  color: #06b6d4;
+  margin-top: 10px;
+}
+
+/* =========================
+   MOBILE CARDS
+========================= */
+
+.card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.entry-card {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  border: 1px solid #d9fbe6;
+}
+
+.entry-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.member {
+  font-size: 13px;
+  color: #475569;
+  margin-bottom: 10px;
+}
+
+.entry-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+.desktop-only {
+  display: block;
+}
+
+.mobile-only {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .nav-buttons {
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .desktop-only {
+    display: none;
+  }
+
+  .mobile-only {
+    display: block;
+  }
+
+  .entry-actions {
+    flex-direction: column;
+  }
+}
+
